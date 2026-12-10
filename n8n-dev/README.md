@@ -191,6 +191,14 @@ The research now identifies **official n8n skills**, a **typed Workflow SDK**, n
 
 **Implementation direction:** prefer the official typed SDK and skills for supported workflow construction, but benchmark against direct JSON and template adaptation before making that path mandatory.
 
+## Reference implementation — monthly invoice collector
+
+A verified end-to-end build, written up as reusable know-how rather than a client artifact: [monthly invoice collector](docs/reference-implementations/monthly-invoice-collector.md).
+
+It covers two mailboxes, date-bounded Gmail search, OCR of PDF attachments through an MCP service, deterministic company classification, LLM field extraction in JSON mode, de-duplication, size-bounded batching and split delivery with an accountant copy. The write-up records the pitfalls that cost real runs: Code-node binary access, parallel HTTP items, MCP error strings, reasoning-model token exhaustion and provider rate limits.
+
+Status: VERIFIED_RUNTIME on one self-hosted n8n 3.0.0 instance; sanitized, with no live identifiers, addresses or secrets, per [ADR-0008](../docs/decisions/0008-repository-roles-and-template.md).
+
 ## Ground rules
 
 - **Do not equate JSON parsing with n8n importability or runtime correctness.** n8n itself separates structural checks from semantic/publish checks.

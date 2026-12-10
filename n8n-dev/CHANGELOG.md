@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-10 - n8n reference implementation
+
+- Added a sanitized write-up of a verified monthly invoice collector: OCR via MCP, deterministic company classification, LLM field extraction, and split delivery.
+- Recorded the runtime pitfalls behind the design (binary data in Code nodes, parallel HTTP items, MCP error handling, reasoning-model token exhaustion, provider throttling).
+- No live instance identifiers, mailbox addresses, credentials or document data are included.
+
 ## 2026-11-24 - AI Workforce
 
 - Introduced n8n and Open WebUI specialist entry points.
